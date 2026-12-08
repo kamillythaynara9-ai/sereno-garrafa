@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Garrafa Térmica Sereno 750 ml · Quente 12 h, gelada 24 h</title>
+<script src="/protecao.js"></script>
+<meta name="description" content="Garrafa térmica Sereno 750 ml em aço inox com parede dupla a vácuo. Café quente por 12 horas, água gelada por 24 horas. Peça pelo WhatsApp.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f7f3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1724" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Garrafa Térmica Sereno 750 ml">
+<meta property="og:description" content="Café quente por 12 horas. Água gelada por 24 horas. Peça pelo WhatsApp.">
+<meta property="og:image" content="og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body class="com-intro">
+
+<!-- Intro: a palavra sereno se enche de líquido, metade quente e metade gelado -->
+<div id="intro" aria-hidden="true">
+  <svg class="intro-svg" viewBox="0 0 600 180" role="presentation">
+    <defs>
+      <clipPath id="letras"><text x="300" y="132" text-anchor="middle">sereno</text></clipPath>
+      <linearGradient id="liq" x1="0" x2="1" y1="0" y2="0">
+        <stop offset="0" stop-color="#ff7a45"/><stop offset=".5" stop-color="#ffb37a"/><stop offset=".5" stop-color="#8fd0ff"/><stop offset="1" stop-color="#2f7fe0"/>
+      </linearGradient>
+    </defs>
+    <text class="intro-contorno" x="300" y="132" text-anchor="middle">sereno</text>
+    <g clip-path="url(#letras)">
+      <g class="intro-nivel">
+        <path class="intro-onda" fill="url(#liq)" d="M-600 40 Q-525 10 -450 40 T-300 40 T-150 40 T0 40 T150 40 T300 40 T450 40 T600 40 T750 40 T900 40 T1050 40 T1200 40 V400 H-600 Z"/>
+      </g>
+    </g>
+  </svg>
+</div>
+
+<!-- Topo fixo -->
+<header id="topo">
+  <a href="#inicio" class="logo" aria-label="Sereno, início">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 24c4-6 8-6 12 0s8 6 12 0" /><path d="M8 16c4-6 8-6 12 0s8 6 12 0" class="l2"/></svg>
+    <span>sereno</span>
+  </a>
+  <a class="btn btn-topo js-whats magnetico" href="#">Quero a minha</a>
+</header>
+
+<main id="inicio">
+
+<!-- 1. Abertura: tela dividida quente | gelado -->
+<section id="abertura" aria-labelledby="t-abertura">
+  <div class="split" id="split">
+    <div class="lado lado-frio"><img src="frio.webp" alt="Garrafa de inox ao lado de cubos de gelo" fetchpriority="high"></div>
+    <div class="lado lado-quente"><img src="quente.webp" alt="Café quente servido da garrafa numa caneca ao pôr do sol"></div>
+    <canvas id="vapor" aria-hidden="true"></canvas>
+    <div class="divisor" aria-hidden="true"><span class="puxador"><svg viewBox="0 0 24 24"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></div>
+    <span class="selo selo-quente" aria-hidden="true"><b>12 h</b> quente</span>
+    <span class="selo selo-frio" aria-hidden="true"><b>24 h</b> gelada</span>
+  </div>
+  <div class="abertura-texto">
+    <h1 id="t-abertura">Seu café quente. <span class="degrade">Sua água gelada.</span> O dia inteiro.</h1>
+    <p>Garrafa térmica Sereno 750 ml, em aço inox com parede dupla a vácuo. Uma garrafa para tudo o que você bebe.</p>
+    <div class="acoes">
+      <a class="btn btn-principal js-whats magnetico" href="#">Pedir pelo WhatsApp</a>
+      <a class="btn btn-claro" href="#oferta">Ver a oferta</a>
+    </div>
+  </div>
+  <svg class="onda onda-baixo" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70 C240 10 480 10 720 60 S1200 120 1440 50 V120 H0Z"/></svg>
+</section>
+
+<!-- 2. Problema e solução -->
+<section id="problema" aria-labelledby="t-problema">
+  <div class="conteudo">
+    <h2 id="t-problema">Você conhece essa história.</h2>
+    <ol class="dores" id="dores"></ol>
+    <div class="solucao revela">
+      <img src="bolsa.webp" alt="Garrafa de inox sendo guardada numa bolsa de tecido" loading="lazy">
+      <div>
+        <h3>A Sereno resolve as três.</h3>
+        <p>Parede dupla com vácuo no meio: o calor não entra e o frio não sai. A tampa rosqueia com vedação de silicone, então ela vai deitada na bolsa sem molhar nada.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Benefícios: a foto muda conforme a rolagem -->
+<section id="beneficios" aria-labelledby="t-beneficios">
+  <svg class="onda onda-cima" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50 C240 120 480 120 720 60 S1200 0 1440 70 V0 H0Z"/></svg>
+  <div class="conteudo">
+    <h2 id="t-beneficios">Feita para o seu dia, não para a prateleira.</h2>
+    <div class="ben-grade">
+      <figure class="ben-foto" aria-hidden="true"><img id="ben-img" src="mao.webp" alt=""></figure>
+      <ul class="ben-lista" id="ben-lista"></ul>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Interação assinatura: o teste do dia -->
+<section id="teste" aria-labelledby="t-teste">
+  <div class="conteudo">
+    <h2 id="t-teste">Faça o teste do dia.</h2>
+    <p class="apoio">Você enche a garrafa às 7h. Arraste e veja como estão as bebidas na hora que você quiser.</p>
+    <div class="relogio">
+      <output id="hora" for="faixa">07:00</output>
+      <input type="range" id="faixa" min="0" max="24" step="0.25" value="0" aria-label="Horas depois de encher a garrafa">
+      <div class="marcas" aria-hidden="true"><span>7h</span><span>13h</span><span>19h</span><span>1h</span><span>7h</span></div>
+    </div>
+    <div class="bebidas">
+      <article class="bebida quente">
+        <h3>Café</h3>
+        <div class="comparar">
+          <div class="medida"><span class="nome">Na Sereno</span><span class="graus" id="c-sereno">90°</span><span class="barra"><i id="cb-sereno"></i></span></div>
+          <div class="medida fraca"><span class="nome">Na caneca comum</span><span class="graus" id="c-comum">90°</span><span class="barra"><i id="cb-comum"></i></span></div>
+        </div>
+        <p class="veredito" id="v-cafe">Recém-passado.</p>
+      </article>
+      <article class="bebida fria">
+        <h3>Água com gelo</h3>
+        <div class="comparar">
+          <div class="medida"><span class="nome">Na Sereno</span><span class="graus" id="a-sereno">3°</span><span class="barra"><i id="ab-sereno"></i></span></div>
+          <div class="medida fraca"><span class="nome">No copo comum</span><span class="graus" id="a-comum">3°</span><span class="barra"><i id="ab-comum"></i></span></div>
+        </div>
+        <p class="veredito" id="v-agua">Trincando.</p>
+      </article>
+    </div>
+    <p class="nota">Simulação ilustrativa, com a garrafa fechada e o ambiente a 25 °C.</p>
+  </div>
+</section>
+
+<!-- 5. Como funciona -->
+<section id="como" aria-labelledby="t-como">
+  <div class="conteudo">
+    <h2 id="t-como">Pedir é rápido.</h2>
+    <ol class="passos">
+      <li class="revela">
+        <span class="num">1</span>
+        <h3>Escolha a sua cor</h3>
+        <div class="cores" id="cores" role="radiogroup" aria-label="Cor da garrafa"></div>
+        <p id="cor-nome">Inox escovado</p>
+      </li>
+      <li class="revela"><span class="num">2</span><h3>Mande no WhatsApp</h3><p>A mensagem já vai pronta com a cor escolhida. A gente confirma o valor do frete para o seu CEP.</p></li>
+      <li class="revela"><span class="num">3</span><h3>Receba em casa</h3><p>Pagamento por Pix ou cartão. Enviamos para todo o Brasil, bem embalada.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 6. Oferta -->
+<section id="oferta" aria-labelledby="t-oferta">
+  <div class="oferta-cartao revela">
+    <img src="limao.webp" alt="Garrafa Sereno de inox com limão ao lado" loading="lazy">
+    <div class="oferta-texto">
+      <h2 id="t-oferta">Oferta de lançamento</h2>
+      <p class="preco"><s>R$ 129,90</s> <b>R$ 99,90</b></p>
+      <p class="parcela">ou 3x de R$ 33,30 sem juros</p>
+      <ul class="inclui" id="inclui"></ul>
+      <div class="contagem" aria-live="off">
+        <p>A condição vale até domingo, 23h59.</p>
+        <div id="contagem"><span><b>0</b>dias</span><span><b>00</b>horas</span><span><b>00</b>min</span><span><b>00</b>seg</span></div>
+      </div>
+      <a class="btn btn-principal js-whats magnetico" href="#">Garantir a minha</a>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Perguntas frequentes -->
+<section id="duvidas" aria-labelledby="t-duvidas">
+  <div class="conteudo estreito">
+    <h2 id="t-duvidas">Perguntas que sempre chegam.</h2>
+    <div class="faq" id="faq"></div>
+  </div>
+</section>
+
+<!-- 8. Chamada final -->
+<section id="final" aria-labelledby="t-final">
+  <svg class="onda onda-cima" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50 C240 120 480 120 720 60 S1200 0 1440 70 V0 H0Z"/></svg>
+  <div class="conteudo">
+    <h2 id="t-final">Às 19h, o café das 7h ainda vai estar quente.</h2>
+    <p>Peça hoje e garanta o preço de lançamento.</p>
+    <a class="btn btn-branco js-whats magnetico" href="#">Pedir pelo WhatsApp</a>
+  </div>
+</section>
+
+</main>
+
+<footer id="rodape">
+  <a href="#inicio" class="logo"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 24c4-6 8-6 12 0s8 6 12 0" /><path d="M8 16c4-6 8-6 12 0s8 6 12 0" class="l2"/></svg><span>sereno</span></a>
+  <p>Garrafas térmicas para o dia inteiro.</p>
+  <nav aria-label="Links do rodapé"><a href="termos.html">Termos de uso</a><a href="privacidade.html">Privacidade</a><a href="#" class="js-whats">WhatsApp</a></nav>
+  <p class="direitos">© <span id="ano">2026</span> Sereno · Site por DERS</p>
+</footer>
+
+<a class="whats-flutuante js-whats" href="#" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>
+</a>
+
+<div id="cookies" hidden>
+  <p>Usamos cookies só para o site funcionar bem. Veja a <a href="privacidade.html">política de privacidade</a>.</p>
+  <button type="button" class="btn btn-principal" id="cookies-ok">Entendi</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
